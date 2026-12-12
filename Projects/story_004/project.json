@@ -1,0 +1,129 @@
+{
+  "story_id": "story_004",
+  "source_url": "https://www.threads.com/@dlinh.org69/post/DgmCxR1EvFD",
+  "created_at": "2026-12-07T07:44:02",
+  "updated_at": "2026-12-07T12:46:05",
+  "items": [
+    {
+      "item_id": "post",
+      "label": "Post",
+      "image_filename": "post.png",
+      "audio_filename": "post.mp3",
+      "author": "dlinh.org69",
+      "post_url": "https://www.threads.com/@dlinh.org69/post/DgmCxR1EvFD",
+      "likes": 33200,
+      "original_text": "khoá huấn luyện điệp viên bố thành công xuất sắc",
+      "rule_normalized_text": "khoá huấn luyện điệp viên bố thành công xuất sắc",
+      "normalized_text": "khoá huấn luyện điệp viên bố thành công xuất sắc",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+2%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    },
+    {
+      "item_id": "comment_01",
+      "label": "Comment 01",
+      "image_filename": "comment_01.png",
+      "audio_filename": "comment_01.mp3",
+      "author": "tiemlencua0907",
+      "post_url": "https://www.threads.com/@tiemlencua0907/post/DgmuU3ZkTi8",
+      "likes": 6,
+      "original_text": "K liên quan nhma mọi ngừi để ý sốp tý đii mòo🥺",
+      "rule_normalized_text": "Không liên quan nhưng mà mọi ngừi để ý sốp tý đii mòo",
+      "normalized_text": "Không liên quan nhưng mà mọi người để ý sốp tý đi mòo",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+2%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    },
+    {
+      "item_id": "comment_02",
+      "label": "Comment 02",
+      "image_filename": "comment_02.png",
+      "audio_filename": "comment_02.mp3",
+      "author": "aladdin123476",
+      "post_url": "https://www.threads.com/@aladdin123476/post/DgmDb9qiQDv",
+      "likes": 485,
+      "original_text": "Ko con thì là bố 😢",
+      "rule_normalized_text": "Không con thì là bố",
+      "normalized_text": "Không con thì là bố",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+2%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    },
+    {
+      "item_id": "comment_03",
+      "label": "Comment 03",
+      "image_filename": "comment_03.png",
+      "audio_filename": "comment_03.mp3",
+      "author": "_hngtanh.71",
+      "post_url": "https://www.threads.com/@_hngtanh.71/post/DgmE7RSkq9t",
+      "likes": 226,
+      "original_text": "Thật ra có đến 2 đứa ăn bám:))",
+      "rule_normalized_text": "Thật ra có đến 2 đứa ăn bám",
+      "normalized_text": "Thật ra có đến 2 đứa ăn bám",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+2%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    },
+    {
+      "item_id": "comment_04",
+      "label": "Comment 04",
+      "image_filename": "comment_04.png",
+      "audio_filename": "comment_04.mp3",
+      "author": "abcvip_maidinh86",
+      "post_url": "https://www.threads.com/@abcvip_maidinh86/post/DgmZcGDESBz",
+      "likes": 75,
+      "original_text": "Con ăn bám là bth mà bố :))",
+      "rule_normalized_text": "Con ăn bám là bình thường mà bố",
+      "normalized_text": "Con ăn bám là bình thường mà bố",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+2%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    },
+    {
+      "item_id": "comment_05",
+      "label": "Comment 05",
+      "image_filename": "comment_05.png",
+      "audio_filename": "comment_05.mp3",
+      "author": "zebra.36194597",
+      "post_url": "https://www.threads.com/@zebra.36194597/post/DgmYLaPlvRE",
+      "likes": 5,
+      "original_text": "Pinned\nMuốn k bảo xem bói thì tự lập lo cho bản thân đi, tiết kiệm dành lấy 1 khoản phòng khi xin bố k cho :))\nÀ mà ai mún típ kiệm thì dùg MB nhá, đây t mua đôi giày mà hoàn cỡ này",
+      "rule_normalized_text": "Pinned\nMuốn không bảo xem bói thì tự lập lo cho bản thân đi, tiết kiệm dành lấy 1 khoản phòng khi xin bố không cho\nÀ mà ai mún típ kiệm thì dùg MB nhá, đây tao mua đôi giày mà hoàn cỡ này",
+      "normalized_text": "Pinned\nMuốn không bảo xem bói thì tự lập lo cho bản thân đi, tiết kiệm dành lấy 1 khoản phòng khi xin bố không cho.\nÀ mà ai muốn tiết kiệm thì dùng MB nhá, đây tao mua đôi giày mà hoàn cỡ này.",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+2%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    }
+  ],
+  "comment_pool": []
+}

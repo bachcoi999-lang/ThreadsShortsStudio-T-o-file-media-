@@ -1,0 +1,33 @@
+{
+  "last_edit_dir": "E:/! Footage/test",
+  "default_voice_name": "vi-VN-HoaiMyNeural",
+  "default_rate": "+0%",
+  "default_pitch": "+0Hz",
+  "voice_presets": [
+    {
+      "name": "Vie_nữ_10%speed",
+      "voice_name": "vi-VN-HoaiMyNeural",
+      "rate": "+10%",
+      "pitch": "+0Hz"
+    }
+  ],
+  "prepend_lead_in": false,
+  "replace_newlines_with_period": true,
+  "min_discovery_likes": 3000,
+  "short_comment_max_len": 4,
+  "short_comment_min_likes": 100,
+  "ollama_model": "qwen2.5:7b",
+  "ollama_url": "http://localhost:11434",
+  "rvc_enabled": true,
+  "rvc_root": "E:\\AAI\\RVC20260718Nvidia50x0\\RVC20260718Nvidia50x0",
+  "rvc_model": "Furina_e940_s11280.pth",
+  "rvc_index": "E:\\AAI\\RVC20260718Nvidia50x0\\RVC20260718Nvidia50x0\\assets\\weights\\added_IVF1374_Flat_nprobe_1_Furina_v2.index",
+  "rvc_f0_method": "rmvpe",
+  "rvc_transpose": 0,
+  "rvc_profiles": {
+    "Furina_e940_s11280.pth": {
+      "index": "E:\\AAI\\RVC20260718Nvidia50x0\\RVC20260718Nvidia50x0\\assets\\weights\\added_IVF1374_Flat_nprobe_1_Furina_v2.index",
+      "transpose": 0
+    }
+  }
+}

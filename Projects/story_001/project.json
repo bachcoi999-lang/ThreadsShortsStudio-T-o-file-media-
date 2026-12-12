@@ -1,0 +1,129 @@
+{
+  "story_id": "story_001",
+  "source_url": "https://www.threads.com/@kuniu.prv/post/DgltFs9Enh_",
+  "created_at": "2026-12-06T23:27:01",
+  "updated_at": "2026-12-07T12:44:35",
+  "items": [
+    {
+      "item_id": "post",
+      "label": "Post",
+      "image_filename": "post.png",
+      "audio_filename": "post.mp3",
+      "author": "kuniu.prv",
+      "post_url": "https://www.threads.com/@kuniu.prv/post/DgltFs9Enh_",
+      "likes": 2000,
+      "original_text": "tôi có thể vẽ tào lao và cũng có thể vẽ thế này:",
+      "rule_normalized_text": "tôi có thể vẽ tào lao và cũng có thể vẽ thế này:",
+      "normalized_text": "Tôi có thể vẽ tào lao và cũng có thể vẽ thế này:",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+11%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    },
+    {
+      "item_id": "comment_01",
+      "label": "Comment 01",
+      "image_filename": "comment_01.png",
+      "audio_filename": "comment_01.mp3",
+      "author": "calocday67",
+      "post_url": "https://www.threads.com/@calocday67/post/Dgl3lVgkYS6",
+      "likes": 74,
+      "original_text": "Ké nè, tui vẽ lên tường thạch cao đó",
+      "rule_normalized_text": "Ké nè, tui vẽ lên tường thạch cao đó",
+      "normalized_text": "Ké nè, tui vẽ lên tường thạch cao đó",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+11%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    },
+    {
+      "item_id": "comment_02",
+      "label": "Comment 02",
+      "image_filename": "comment_02.png",
+      "audio_filename": "comment_02.mp3",
+      "author": "fuongtan2909",
+      "post_url": "https://www.threads.com/@fuongtan2909/post/DgmWb_oo2pJ",
+      "likes": 95,
+      "original_text": "cảm ơn thuạt toán đã cho tôi xem bài viết này :)), sau 1 đống AI SLOP. tôi tưởng bộ môn sắp tuyệt chủng rồi. có cái tranh cũ đang sửa dỏe này :))",
+      "rule_normalized_text": "cảm ơn thuạt toán đã cho tôi xem bài viết này, sau 1 đống AI SLOP. tôi tưởng bộ môn sắp tuyệt chủng rồi. có cái tranh cũ đang sửa dỏe này",
+      "normalized_text": "cảm ơn thuật toán đã cho tôi xem bài viết này, sau 1 đống AI SLOP. tôi tưởng bộ môn sắp tuyệt chủng rồi. có cái tranh cũ đang sửa dở này",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+11%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    },
+    {
+      "item_id": "comment_03",
+      "label": "Comment 03",
+      "image_filename": "comment_03.png",
+      "audio_filename": "comment_03.mp3",
+      "author": "emiu_chinhminh",
+      "post_url": "https://www.threads.com/@emiu_chinhminh/post/DgnVBEfo3yk",
+      "likes": 2,
+      "original_text": "quá ẹp :3",
+      "rule_normalized_text": "quá ẹp",
+      "normalized_text": "quá ẹp",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+11%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    },
+    {
+      "item_id": "comment_04",
+      "label": "Comment 04",
+      "image_filename": "comment_04.png",
+      "audio_filename": "comment_04.mp3",
+      "author": "duongz_duongz",
+      "post_url": "https://www.threads.com/@duongz_duongz/post/Dgl2eRAkpsO",
+      "likes": 14,
+      "original_text": "Ê làm tui nhớ đến cái logo một thời của tui, chắc ý tưởng lớn gặp nhau",
+      "rule_normalized_text": "Ê làm tui nhớ đến cái logo một thời của tui, chắc ý tưởng lớn gặp nhau",
+      "normalized_text": "Ê làm tui nhớ đến cái logo một thời của tui, chắc ý tưởng lớn gặp nhau",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+11%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    },
+    {
+      "item_id": "comment_05",
+      "label": "Comment 05",
+      "image_filename": "comment_05.png",
+      "audio_filename": "comment_05.mp3",
+      "author": "thang_win1410",
+      "post_url": "https://www.threads.com/@thang_win1410/post/DgmIBtdEXVa",
+      "likes": 11,
+      "original_text": "K phải paint chỉ vẽ được căn nhà hoi hã🥰",
+      "rule_normalized_text": "Không phải paint chỉ vẽ được căn nhà thôi hã",
+      "normalized_text": "Không phải Paint chỉ vẽ được căn nhà thôi hã",
+      "diff_warnings": [],
+      "voice": {
+        "voice_name": "vi-VN-HoaiMyNeural",
+        "rate": "+11%",
+        "pitch": "+0Hz"
+      },
+      "status": "done",
+      "error_message": ""
+    }
+  ],
+  "comment_pool": []
+}
